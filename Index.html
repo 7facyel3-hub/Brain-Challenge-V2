@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10152f">
+  <title>Brain Challenge V2 | تحدّي العباقرة</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="logo">🧠</div>
+      <div><p class="eyebrow">الإصدار الثاني</p><h1>Brain Challenge <span>V2</span></h1></div>
+      <button id="soundBtn" class="icon-btn" aria-label="تشغيل أو إيقاف الصوت">🔊</button>
+    </header>
+
+    <section id="home" class="panel">
+      <div class="hero">
+        <div class="hero-icon">🏆</div>
+        <p class="eyebrow">هل أنت مستعد؟</p>
+        <h2>تحدّى ذكاءك!</h2>
+        <p>حلّ الألغاز، اجمع النقاط، وارتقِ عبر المستويات.</p>
+      </div>
+      <div class="stats">
+        <div><strong id="bestHome">0</strong><span>أفضل نتيجة</span></div>
+        <div><strong>10</strong><span>ألغاز في هذه النسخة</span></div>
+        <div><strong>⏱️ 20</strong><span>ثانية لكل لغز</span></div>
+      </div>
+      <button id="startBtn" class="primary">🚀 ابدأ التحدّي</button>
+      <button id="shareHome" class="secondary">👥 تحدّى صديقاً</button>
+      <p class="tiny">النسخة الأولى محفوظة — هذه نسخة مستقلة للتطوير.</p>
+    </section>
+
+    <section id="game" class="panel hidden">
+      <div class="game-meta">
+        <span id="levelLabel">المستوى 1 / 10</span>
+        <span>⭐ <b id="score">0</b></span>
+      </div>
+      <div class="progress"><div id="progressFill"></div></div>
+      <div class="timer-row"><span>الوقت المتبقي</span><strong id="timer">20</strong></div>
+      <div class="question-card">
+        <div id="qEmoji" class="q-emoji">🧩</div>
+        <h2 id="question">...</h2>
+      </div>
+      <div id="answers" class="answers"></div>
+      <p id="feedback" class="feedback" aria-live="polite"></p>
+      <button id="nextBtn" class="primary hidden">السؤال التالي ←</button>
+    </section>
+
+    <section id="result" class="panel hidden">
+      <div class="hero">
+        <div class="hero-icon">🎉</div>
+        <p class="eyebrow">انتهى التحدّي</p>
+        <h2 id="resultTitle">أحسنت!</h2>
+        <p id="resultText">نتيجتك رائعة.</p>
+      </div>
+      <div class="result-score"><strong id="finalScore">0</strong><span>نقطة</span></div>
+      <p id="bestText" class="best-text"></p>
+      <button id="againBtn" class="primary">🔁 العب من جديد</button>
+      <button id="shareResult" class="secondary">👥 شارك نتيجتك مع الأصدقاء</button>
+      <button id="homeBtn" class="text-btn">العودة للرئيسية</button>
+    </section>
+
+    <footer>Brain Challenge V2 · تحدّي العباقرة 🧠</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
